@@ -1,0 +1,59 @@
+@media (max-width: 84.4rem) {
+    html{
+        font-size: 100%;
+    }    
+}
+
+@media (max-width: 64rem) {
+    html{
+        font-size: 95%;
+    } 
+    .main{
+        width: 90%;
+    }
+
+    .reviewers{
+        grid-column: 1/3;
+    }
+
+    .google{
+        grid-column: 1/3;
+        margin-left: 170px;
+    }
+
+    .meta{
+        grid-column: 1/3;
+        justify-self: center;
+        margin-left: -180px;
+    }
+}
+
+@media (max-width: 26rem) {
+    html{
+        font-size: 95%;
+    }
+
+    .main{
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 2%;
+        margin: 50px auto;
+    }
+    .reviewers{
+        grid-row: 1/2;
+    }
+
+    .R-main p{
+        font-size: 1.17rem;
+    }
+
+    .google{
+        width: 400px;
+        justify-self: start;
+    }
+    .google, .meta{
+        width: 100%;
+        margin: 0 auto;
+    }
+
+}
